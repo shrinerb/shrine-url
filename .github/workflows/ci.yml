@@ -21,6 +21,12 @@ jobs:
           - "4.0"
           - "4.1"
 
+    services:
+      httpbin:
+        image: kennethreitz/httpbin
+        ports:
+          - 80:80
+
     steps:
       - uses: actions/checkout@v7
 
